@@ -1,4 +1,8 @@
-Google-certified Data Analyst | Python & SQL. I genuinely enjoy cleaning, structuring, and refining raw data into analysis-ready pipelines.
+### Hi there 👋
+
+I recently completed the **Google Data Analytics Certificate**. I work with **Python** and **SQL** to query datasets, resolve inconsistencies, and build analysis-ready pipelines.
+
+I genuinely enjoy the process of cleaning, structuring, and refining raw data—turning preparation into one of the most rewarding parts of my analytical work.
 
 
 #### Connect with me at [Linkedin](https://www.linkedin.com/in/natallya-kaval-kova-56a8ab172/)
