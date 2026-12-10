@@ -1,6 +1,9 @@
 ### Hi there, 
 
-Recently completed the Google Data Analytics Certificate with a focus on data cleaning, preparation, and querying. Experienced in using Python and SQL to structure raw datasets, resolve inconsistencies, and build clean pipelines ready for analysis.
+I recently completed the **Google Data Analytics Certificate**. I work with **Python** and **SQL** to query datasets, resolve inconsistencies, and build analysis-ready pipelines.
+
+I genuinely enjoy the process of cleaning, structuring, and refining raw data—turning preparation into one of the most rewarding parts of my analytical work.
+
 
 #### Connect with me at [Linkedin](https://www.linkedin.com/in/natallya-kaval-kova-56a8ab172/)
 
